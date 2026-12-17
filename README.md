@@ -5,7 +5,7 @@
 
 **Partner:** Babies Daycare · **Partner's role:** Director of Operations
 **Team:** Daiana Ortiz · **Course:** CMP 464/343 Product 2 · **Last updated:** December 14, 2026
-**Live demo:** [deployment URL, video link, or "see Demo section"]
+**Live demo:** 127.0.0.1:5000
 
 ---
 
@@ -150,14 +150,13 @@ flowchart LR
 
 ## 10. Partner Feedback
 
-**Date and format:** [in person / video call]
+**Date and format:** December 16, 2026 - video call
 
-- "Quote 1"
-- "Quote 2"
+- "Seems straight forward"
 
-**What worked:**
-**What didn't / was confusing:**
-**What they'd want next:**
+**What worked:** The local demo showed that a child could be signed in with a temperature, signed out, and found in attendance history by date
+**What didn't / was confusing:** Will the attendance sheet prior and the new one be meshed together the next time
+**What they'd want next:** Being able to see which child is there and being able to put the parents or guardians name to sign them in and out.
 
 ---
 
@@ -165,3 +164,5 @@ flowchart LR
 ## 11. What We Learned
 
 *What you didn't know at first, how you figured it out (which tools, tutorials and AI), where the AI got it wrong, and what you'd do differently.*
+
+Flask can run without SQLite. ChildAtCare uses SQLite because it needs to save attendance history. Flask receives the sign-in and sign-out forms, and SQLite keeps the records after you close the app.
