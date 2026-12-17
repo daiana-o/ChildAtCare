@@ -156,6 +156,7 @@ flowchart LR
 **Date and format:** December 16, 2026 - video call
 
 - "Seems straight forward"
+- "I'd like to known which parent or guardian is picking up each child on there for the sign out"
 
 **What worked:** The local demo showed that a child could be signed in with a temperature, signed out, and found in attendance history by date
 **What didn't / was confusing:** Will the attendance sheet prior and the new one be meshed together the next time
