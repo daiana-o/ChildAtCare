@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: #f1f6f5;
+    color: #182926;
+}
+
+main {
+    max-width: 48rem;
+    margin: auto;
+    padding: 1.5rem;
+}
+
+section, .message, .table-wrap {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: white;
+    border-radius: 0.75rem;
+}
+
+form {
+    display: grid;
+    gap: 0.65rem;
+    max-width: 24rem;
+}
+
+input, button {
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 0.6rem;
+    border-radius: 0.4rem;
+    font: inherit;
+}
+
+input {
+    width: 100%;
+    border: 1px solid #6b827e;
+}
+
+button {
+    background: #11645a;
+    color: white;
+    border: 0;
+    cursor: pointer;
+}
+
+a {
+    color: #09584e;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 0.75rem;
+    border-bottom: 1px solid #d9e4e1;
+    text-align: left;
+}

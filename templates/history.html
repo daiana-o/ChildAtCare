@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>History | ChildAtCare</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <main>
+        <h1>Attendance history</h1>
+        <p><a href="{{ url_for('attendance') }}">Back to attendance</a></p>
+
+        <form method="get" action="{{ url_for('history') }}">
+            <label for="date">Attendance date</label>
+            <input id="date" name="date" type="date" value="{{ selected_date }}" required>
+            <button>Show records</button>
+        </form>
+
+        {% if records %}
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Child</th>
+                            <th scope="col">Check-in</th>
+                            <th scope="col">Temperature (°F)</th>
+                            <th scope="col">Check-out</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for record in records %}
+                            <tr>
+                                <td>{{ record["child_name"] }}</td>
+                                <td>{{ record["check_in"] }}</td>
+                                <td>{{ record["temperature_f"] }}</td>
+                                <td>{{ record["check_out"] or "Still signed in" }}</td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% else %}
+            <p>No attendance records for this date.</p>
+        {% endif %}
+    </main>
+</body>
+</html>

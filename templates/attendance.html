@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Attendance | ChildAtCare</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <main>
+        <h1>ChildAtCare</h1>
+        <p><a href="{{ url_for('history') }}">View attendance history</a></p>
+
+        {% if message %}
+            <p class="message" role="status">{{ message }}</p>
+        {% endif %}
+
+        <section>
+            <h2>Sign in</h2>
+            <form method="post" action="{{ url_for('save_attendance') }}">
+                <label for="check-in-name">Child’s name</label>
+                <input id="check-in-name" name="child_name" required>
+
+                <label for="temperature">Temperature (°F)</label>
+                <input id="temperature" name="temperature" type="number"
+                       step="any" inputmode="decimal" required>
+
+                <button name="action" value="check_in">Sign in</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Sign out</h2>
+            <form method="post" action="{{ url_for('save_attendance') }}">
+                <label for="check-out-name">Child’s name</label>
+                <input id="check-out-name" name="child_name" required>
+
+                <button name="action" value="check_out">Sign out</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
