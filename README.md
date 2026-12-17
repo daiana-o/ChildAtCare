@@ -144,7 +144,10 @@ flowchart LR
 
 *Screenshots, a GIF, a video (under 2 min), or a live link. For automations, show the whole flow from trigger to result.*
 
-![Screenshot](screenshot.png)
+<img width="1470" height="956" alt="Screenshot 2026-12-16 at 8 16 20 PM" src="https://github.com/user-attachments/assets/84989fd7-b8d0-4ec8-96c7-86db85dd5a7f" />
+<img width="1470" height="956" alt="Screenshot 2026-12-16 at 8 16 24 PM" src="https://github.com/user-attachments/assets/93fd6c59-9aa1-4859-92d5-edac7e129f01" />
+
+
 
 ---
 
